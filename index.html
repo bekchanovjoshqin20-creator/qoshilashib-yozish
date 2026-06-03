@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airmee – Your Live Forecaster</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">AIRMEE</a>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Pages</a>
+        <a href="#">Platform</a>
+        <a href="#">Support</a>
+      </nav>
+      <button class="nav-cta">Get Started</button>
+      <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()"></button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#">Home</a>
+      <a href="#">Pages</a>
+      <a href="#">Platform</a>
+      <a href="#">Support</a>
+      <button class="nav-cta">Get Started</button>
+    </div>
+  </header>
+ 
+  
+  <section class="hero">
+    <div class="hero-bg-circles" aria-hidden="true">
+      <span class="circle c1"></span>
+      <span class="circle c2"></span>
+      <span class="circle c3"></span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-heading">Your Live<br/>Forecaster</h1>
+        <p class="hero-sub">Stay ahead of the weather with real-time alerts, personalized forecasts, and smart outdoor planning tools.</p>
+        <button class="btn-primary">Download App</button>
+      </div>
+      <div class="hero-phones">
+        <img src="Group 92.png" alt="Weather app on phones" class="phones-img" />
+      </div>
+    </div>
+  </section>
+ 
+  
+  <section class="features-row">
+    <div class="feature-item">
+      <div class="feat-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </div>
+      <h3 class="feat-title">Personalized</h3>
+      <p class="feat-desc">A personalized weather report that shows the best time and place for couples to enjoy outdoor activities based on their preferences and location.</p>
+    </div>
+    <div class="feature-item">
+      <div class="feat-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      </div>
+      <h3 class="feat-title">Gallery</h3>
+      <p class="feat-desc">A cloud gallery that allows users to upload and share their photos and videos of the sky and the weather with other users and get feedback and tips.</p>
+    </div>
+    <div class="feature-item">
+      <div class="feat-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <h3 class="feat-title">Mood Tracker</h3>
+      <p class="feat-desc">A mood tracker that analyzes the user's mood based on the weather and suggests activities, music, or quotes to cheer them up or calm them down.</p>
+    </div>
+  </section>
+ 
+  
+  <section class="plan-section">
+    <div class="plan-phone">
+      <img src="Group 92.png" alt="App on phone" class="plan-phone-img" />
+    </div>
+    <div class="plan-arrow" aria-hidden="true">
+      <svg width="72" height="20" viewBox="0 0 72 20" fill="none">
+        <line x1="0" y1="10" x2="60" y2="10" stroke="#3B2A00" stroke-width="1.5"/>
+        <polyline points="52,3 62,10 52,17" stroke="#3B2A00" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="plan-text">
+      <h2 class="plan-heading">Plan Your Outdoor<br/>Activities with Ease</h2>
+      <p class="plan-sub">Get notified before rain stops.<br/>Plan your outdoor activities</p>
+      <ul class="plan-list">
+        <li><span class="chk"></span> Share your weather stories and photos.</li>
+        <li><span class="chk"></span> Custom weather alerts and notifications.</li>
+        <li><span class="chk"></span> Smart weather integrations for your home.</li>
+      </ul>
+    </div>
+  </section>
+ 
+  
+  <section class="dark-cards">
+    <div class="dark-card">
+      <div class="dark-card-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h4>Community</h4>
+      <p>Connect with weather enthusiasts around the world. Share forecasts, tips and local weather stories.</p>
+    </div>
+    <div class="dark-card">
+      <div class="dark-card-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <h4>Live Forecast</h4>
+      <p>Real-time, hyper-local weather data updated every minute so you always know what's coming next.</p>
+    </div>
+    <div class="dark-card dark-card--amber">
+      <div class="dark-card-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h4>Smart Alerts</h4>
+      <p>Get intelligent push notifications for sudden weather changes, storms, or perfect outdoor windows.</p>
+    </div>
+  </section>
+ 
+  
+  
+ 
+  <script>
+    function toggleMenu() {
+      var m = document.getElementById('navMobile');
+      m.classList.toggle('open');
+    }
+    // FAQ smooth open
+    document.querySelectorAll('.faq-item').forEach(function(el) {
+      el.addEventListener('toggle', function() {});
+    });
+  </script>
+</body>
+</html>
